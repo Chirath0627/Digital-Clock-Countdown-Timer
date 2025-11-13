@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background:  #0899b3;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1{
+    color: #cc0a0a;
+    font-size: 60px;
+}
+
+main {
+    background: #1e1e1e;
+    border: 2px solid #00fff0;
+    border-radius: 10px;
+    padding: 20px;
+    width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px #00fff0;
+}
+
+h1, h3 {
+    color: #00fff0;
+}
+
+#clock-display .time{
+    font-size: 3rem;
+    text-shadow: 0 0 10px #00fff0;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 20px;
+}
+
+#clock-display .date{
+    font-size: 1.2rem;
+    color: #aaa;
+    margin-top: 20px;
+    text-shadow: 0 0 5px #00fff0;
+}
+
+#countdown-timer{
+    margin-top: 25px;
+    padding: 30px;
+    border: 2px solid #00fff0;
+    border-radius: 8px;
+}
+input {
+  width: 70px;
+  background: #1e1e1e;
+  border: 2px solid #00fff0;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 1.1rem;
+  text-align: center;
+  margin: 5px;
+  padding: 5px;
+}
+input:focus {
+    outline: none; 
+    box-shadow: 0 0 10px #00fff0;
+}
+
+#output{
+    margin-top: 15px;
+}
+
+button{
+    color: #00fff0;
+    background: #121212;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.timer-buttons{
+    margin: 5px;
+}
+
+button:hover {
+  background: #02c7b8;
+  box-shadow: 0 0 10px #00fff0;
+  color: #fff;
+}
+
+footer{
+    margin-top: 50px;
+}
